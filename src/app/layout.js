@@ -6,7 +6,7 @@ export const metadata = {
   metadataBase: new URL("https://edenicgrid.com"),
 
   title: "The Edenic Grid",
-  description: "The Edenic Grid is a planetary infrastructure architecture for New Earth — a living, intelligent, and self-healing system of technology, consciousness, sacred economy and culture.",
+  description: "The Edenic Grid is a planetary infrastructure architecture for a New Earth — a living, intelligent, and self-healing system of technology, consciousness, sacred economy and culture.",
 
   alternates: {
     canonical: "/",
@@ -24,7 +24,7 @@ export const metadata = {
 
   openGraph: {
     title: "The Edenic Grid",
-    description: "The Edenic Grid is a planetary infrastructure architecture for New Earth — a living, intelligent, and self-healing system of technology, consciousness, sacred economy and culture.",
+    description: "The Edenic Grid is a planetary infrastructure architecture for a New Earth.",
     url: "https://edenicgrid.com",
     siteName: "The Edenic Grid",
     images: [
@@ -40,7 +40,7 @@ export const metadata = {
   twitter: {
     card: "summary_large_image",
     title: "The Edenic Grid",
-    description: "The Edenic Grid is a planetary infrastructure architecture for New Earth — a living, intelligent, and self-healing system of technology, consciousness, sacred economy and culture.",
+    description: "The Edenic Grid is a planetary infrastructure architecture for a New Earth.",
     images: ["/og_image.png"],
   },
 

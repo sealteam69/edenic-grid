@@ -8,7 +8,7 @@ export default function Home() {
 
             <div className="message">
               <p>A new grid is arriving.</p>
-              <p>The infrastructure is still coming online.</p>
+              <p>The infrastructure is coming online.</p>
             </div>
 
             <div className="diagnostic">
